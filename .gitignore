@@ -1,0 +1,9 @@
+*.o
+*.out
+*.tgz
+.DS_Store
+c0vm
+c0vmd
+lightsout
+lightsout-d
+*-test
